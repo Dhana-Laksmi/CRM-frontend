@@ -1,0 +1,13 @@
+OAuth client created
+Client ID:1059779548190-644vn8olhj4qug50jj14fv9cevpicim8.apps.googleusercontent.com
+Client secret: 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
+
+{"web":{
+"client_id":"1059779548190-644vn8olhj4qug50jj14fv9cevpicim8.apps.googleusercontent.com",
+"project_id":"my-project-55608",
+"auth_uri":"https://accounts.google.com/o/oauth2/auth",
+"token_uri":"https://oauth2.googleapis.com/token",
+"auth_provider_x509_cert_url":"https://www.googleapis.com/oauth2/v1/certs",
+"client_secret":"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",
+"redirect_uris":["http://localhost:8080/login/oauth2/code/google"],
+"javascript_origins":["http://localhost:8080"]}}

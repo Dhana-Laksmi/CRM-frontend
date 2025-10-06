@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john.doe@email.com",
+    "phone": "+91 98765 43210",
+    "location": "Chennai, India",
+    "avatar": "https://i.pravatar.cc/150?img=3"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "jane.smith@email.com",
+    "phone": "+91 91234 56789",
+    "location": "Bangalore, India",
+    "avatar": "https://i.pravatar.cc/150?img=5"
+  },
+  {
+    "id": 3,
+    "name": "Johnson",
+    "email": "michael.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+
+  {
+    "id": 4,
+    "name": "Dhana Kannan",
+    "email": "dhana@email.com",
+    "phone": "+91 98765 43210",
+    "location": "Chennai, India",
+    "avatar": "https://i.pravatar.cc/150?img=3"
+  },
+  {
+    "id": 5,
+    "name": "Pukuzhini",
+    "email": "Pukuzhini@email.com",
+    "phone": "+91 91234 56789",
+    "location": "Bangalore, India",
+    "avatar": "https://i.pravatar.cc/150?img=5"
+  },
+  {
+    "id": 6,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 7,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 8,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 9,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 10,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 11,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 12,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 13,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 14,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 15,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 16,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 17,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 18,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 19,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+
+  {
+    "id": 20,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 21,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 22,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 23,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 24,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 25,
+    "name": "Kulalini",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 26,
+    "name": "Pukusmay",
+    "email": "kulalini.j@email.com",
+    "phone": "+91 99887 76655",
+    "location": "Hyderabad, India",
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  }
+]
